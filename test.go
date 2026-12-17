@@ -1,10 +1,15 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+
+	"github.com/texttheater/golang-levenshtein/levenshtein"
+)
 
 func main() {
 	hello := "Hello"
 	world := "World"
 
-	fmt.Println(hello, world)
+	distance := levenshtein.DistanceForStrings([]rune(hello), []rune(world), levenshtein.DefaultOptionsWithSub)
+	fmt.Printf("Distance between %q and %q: %d\n", hello, world, distance)
 }
