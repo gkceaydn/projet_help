@@ -99,3 +99,9 @@ func main() {
 		fmt.Printf("%-8s %-8s -> %d\n", p.Prenom, p.Nom, p.Flag)
 	}
 }
+
+
+
+//hello
+
+
